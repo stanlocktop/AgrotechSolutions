@@ -11,6 +11,13 @@
 </head>
 <body>
 
+<!-- EXW Banner Top -->
+<div class="exw-banner py-2 text-center">
+    <div class="container">
+        <span><i class="fas fa-warehouse me-2"></i><strong>Вся техніка відпускається зі складу підприємства на умовах EXW (Інкотермс 2010).</strong> Ви отримуєте товар безпосередньо зі складу з оформленням усіх необхідних документів.</span>
+    </div>
+</div>
+
 <div class="top-bar py-2 d-none d-lg-block">
     <div class="container">
         <div class="d-flex justify-content-between align-items-center">
@@ -33,9 +40,9 @@
     <div class="container py-4 py-md-5">
         <div class="row align-items-center g-5">
             <div class="col-lg-7">
-                <span class="badge bg-success-subtle text-success-emphasis mb-3 fs-6 fw-semibold px-3 py-2">Виробник №1 в Україні</span>
+                <span class="badge bg-success-subtle text-success-emphasis mb-3 fs-6 fw-semibold px-3 py-2">Офіційний дилер в Україні</span>
                 <h1 class="display-3 fw-bold mb-3">АГРОТЕХ СОЛЮШН</h1>
-                <p class="lead text-secondary mb-4">Продаж аграрної техніки преміум-класу. Трактори, комбайни, навісне обладнання – в наявності та під замовлення.</p>
+                <p class="lead text-secondary mb-4">Продаж аграрної техніки — трактори, навісне обладнання. В наявності та під замовлення. Відпрацьований підхід, повний пакет документів.</p>
                 <div class="d-flex flex-wrap gap-3">
                     <a href="#catalog" class="btn btn-success btn-lg px-4 py-3 rounded-4 shadow-sm">Перейти в каталог <i class="fas fa-arrow-right ms-2"></i></a>
                     <a href="#contact" class="btn btn-outline-secondary btn-lg px-4 py-3 rounded-4">Зв'язатися з нами</a>
@@ -46,7 +53,7 @@
                     <div class="d-flex justify-content-around">
                         <div class="text-center">
                             <i class="fas fa-tractor fs-1 text-success mb-2"></i>
-                            <div class="fw-bold fs-4">50+</div>
+                            <div class="fw-bold fs-4">8+</div>
                             <div class="small text-muted">моделей техніки</div>
                         </div>
                         <div class="text-center">
@@ -76,7 +83,6 @@
         <div class="d-flex flex-wrap justify-content-center gap-3 mb-5">
             <button class="filter-btn btn btn-outline-success rounded-pill px-4 py-2 fw-semibold active" data-filter="all">Вся техніка</button>
             <button class="filter-btn btn btn-outline-success rounded-pill px-4 py-2 fw-semibold" data-filter="tractor">Трактори</button>
-            <button class="filter-btn btn btn-outline-success rounded-pill px-4 py-2 fw-semibold" data-filter="combine">Комбайни</button>
             <button class="filter-btn btn btn-outline-success rounded-pill px-4 py-2 fw-semibold" data-filter="attachment">Навісне обладнання</button>
         </div>
 
@@ -144,6 +150,12 @@
             </div>
         </div>
         <hr class="my-4 bg-white-50">
+        <!-- EXW Banner Bottom -->
+        <div class="exw-banner-footer text-center py-3 mb-3 rounded-3">
+            <i class="fas fa-warehouse me-2"></i>
+            <strong>Вся техніка відпускається зі складу підприємства на умовах EXW (Інкотермс 2010).</strong><br>
+            <span class="small">Ви отримуєте товар безпосередньо зі складу з оформленням усіх необхідних документів.</span>
+        </div>
         <div class="text-center small text-white-50">
             © 2026 АГРОТЕХ СОЛЮШН. Всі права захищено. Сучасна аграрна техніка.
         </div>
@@ -158,22 +170,20 @@
     <div class="modal-content border-0 shadow-lg rounded-4">
       <div class="modal-header border-0 pb-0">
         <h5 class="modal-title fw-bold fs-4" id="productModalLabel">Назва товару</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрити"></button>
       </div>
       <div class="modal-body p-4">
         <div class="row g-4">
           <div class="col-md-5 d-flex align-items-center justify-content-center bg-light rounded-4" style="min-height: 250px;">
-            <div id="modalProductIcon" style="font-size: 8rem; color: #3b7a3b;">
-              </div>
+            <div id="modalProductIcon" style="font-size: 8rem; color: #3b7a3b;"></div>
           </div>
           <div class="col-md-7">
             <h3 class="text-success fw-bold mb-2" id="modalProductPrice">Ціна</h3>
             <p class="text-secondary mb-4" id="modalProductDesc">Опис</p>
-            
+
             <h6 class="fw-bold mb-3">Характеристики:</h6>
-            <ul class="list-group list-group-flush mb-4" id="modalProductSpecs">
-              </ul>
-            
+            <ul class="list-group list-group-flush mb-4" id="modalProductSpecs"></ul>
+
             <a href="tel:+380630589036" class="btn btn-success w-100 rounded-pill py-2 fw-semibold">
               <i class="fas fa-phone-alt me-2"></i>Замовити консультацію
             </a>

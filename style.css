@@ -23,6 +23,31 @@ body {
     border-radius: 8px;
 }
 
+/* EXW Banner — top */
+.exw-banner {
+    background-color: #1e4d1e;
+    color: #d4edda;
+    font-size: 1rem;
+    border-bottom: 2px solid #2a6e2a;
+}
+
+.exw-banner strong {
+    color: #ffffff;
+}
+
+/* EXW Banner — footer */
+.exw-banner-footer {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.5rem;
+    line-height: 1.7;
+}
+
+.exw-banner-footer strong {
+    color: #ffffff;
+}
+
 .top-bar {
     background: #f8f9fc;
     border-bottom: 1px solid rgba(0,0,0,0.05);
@@ -89,6 +114,18 @@ body {
     align-items: center;
     justify-content: center;
     border-bottom: 1px solid #eaece5;
+    overflow: hidden;
+}
+
+.product-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-photo {
+    transform: scale(1.04);
 }
 
 .product-img i {
@@ -106,7 +143,7 @@ body {
 }
 
 .product-title {
-    font-size: 1.35rem;
+    font-size: 1.1rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
@@ -119,7 +156,7 @@ body {
 }
 
 .product-price {
-    font-size: 1.4rem;
+    font-size: 1.2rem;
     font-weight: 800;
     color: #1f4f1f;
     letter-spacing: -0.3px;
@@ -193,10 +230,10 @@ hr.bg-white-50 {
         font-size: 2.4rem;
     }
     .product-title {
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
     .product-price {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
     .filter-btn {
         font-size: 0.85rem;
@@ -206,6 +243,9 @@ hr.bg-white-50 {
     .btn-lg {
         font-size: 1rem;
         padding: 0.7rem 1.2rem;
+    }
+    .exw-banner {
+        font-size: 0.78rem;
     }
 }
 
